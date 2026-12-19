@@ -489,7 +489,6 @@ chat.signal.org
 storage.signal.org
 grpc.chat.signal.org
 updates2.signal.org
-streamlabs.com
 signal.art
 signal.group
 signal.link
@@ -701,3 +700,4 @@ api.revanced.app
 www.coral.ai
 docker.n8n.io
 www.docker.com
+streamlabs.com
